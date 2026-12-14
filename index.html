@@ -3,52 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>세계관 설정집 바로가기</title>
+  <title>클릭 가능한 이미지</title>
   <style>
-    * {
-      box-sizing: border-box;
-    }
-
     body {
       margin: 0;
       min-height: 100vh;
       display: grid;
       place-items: center;
-      padding: 16px;
       background: #0b0b0b;
     }
-
-    .image-link {
-      display: block;
-      width: min(100%, 920px);
+    a {
+      display: inline-block;
+      max-width: min(92vw, 920px);
       cursor: pointer;
-      border-radius: 4px;
-      outline-offset: 5px;
     }
-
-    .image-link img {
+    img {
       display: block;
       width: 100%;
       height: auto;
     }
-
-    .image-link:focus-visible {
-      outline: 2px solid #ffffff;
-    }
   </style>
 </head>
 <body>
-  <a
-    class="image-link"
-    href="https://incode55.github.io/mask_/"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="이미지를 클릭하여 Mask 웹사이트 새 탭에서 열기"
-  >
-    <img
-      src="https://raw.githubusercontent.com/Incode55/1/refs/heads/main/sample.png"
-      alt="Mask 웹사이트 바로가기"
-    >
+  <a href="https://incode55.github.io/mask_/"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Mask 웹사이트 새 탭에서 열기">
+    <img src="https://raw.githubusercontent.com/Incode55/1/refs/heads/main/sample.png"
+         alt="클릭하면 Mask 웹사이트로 이동하는 이미지">
   </a>
 </body>
 </html>
